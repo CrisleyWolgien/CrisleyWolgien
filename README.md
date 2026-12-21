@@ -1,46 +1,34 @@
-## 👋 Olá, eu sou o Crisley
+# Olá, sou Crisley Wolgien Simões 👋
 
-Desenvolvedor **Backend Júnior** focado em **Python e FastAPI**, com experiência prática no desenvolvimento de **APIs REST**, autenticação JWT e integração com **PostgreSQL**.  
-Estudante de Engenharia de Software, buscando oportunidade de **estágio ou vaga júnior** para evoluir tecnicamente e contribuir com soluções escaláveis.
+Estudante de Engenharia de Software no Instituto Infnet, com foco em **desenvolvimento backend Python** e experiência profissional em suporte técnico e infraestrutura de TI.
 
----
+Desenvolvo projetos práticos com APIs REST, bancos de dados e automação. Estou aprofundando meus conhecimentos em arquitetura backend, testes automatizados e qualidade de software.
 
-## 🚀 Tecnologias & Ferramentas
+**Busco oportunidades remotas como desenvolvedor backend júnior ou estagiário de desenvolvimento.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+## Tecnologias
 
+| Área | Ferramentas |
+| --- | --- |
+| Backend | Python, FastAPI, APIs REST |
+| Banco de dados | PostgreSQL, SQLite, SQLAlchemy, SQLModel |
+| Infraestrutura e ferramentas | Docker, Git, Linux |
+| Frontend complementar | React, JavaScript |
 
+## Projetos públicos
 
-## 📌 Projetos em Destaque
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [CyberCaixa](https://github.com/CrisleyWolgien/gerenciador-de-gastos) | Gerenciamento de finanças pessoais com API e interface web | FastAPI, SQLModel, PostgreSQL, React |
+| [Astrum Craftfly](https://github.com/CrisleyWolgien/astrum-craftfly) | Landing page institucional responsiva | React, Vite, Tailwind CSS |
 
-### 🔹 Gerenciador de Gastos — API Backend
-API REST desenvolvida com **FastAPI**, com autenticação JWT e persistência em **PostgreSQL**.
+## Em estudo e desenvolvimento
 
-🔗 Repositório: https://github.com/CrisleyWolgien  
-📌 Tecnologias: FastAPI • JWT • PostgreSQL • Git
+- Integrações com serviços externos e automação de rotinas.
+- Modelagem de dados, migrações e testes de integração.
+- Organização e documentação de aplicações para execução reproduzível.
 
----
+## Contato
 
-### 🔹 Astrum Craftfly — Landing Page
-Landing page institucional desenvolvida com **React + Vite**.
-
-🔗 Demo: https://astrum-craftfly.vercel.app/  
-🔗 Repositório: https://github.com/CrisleyWolgien/astrum-craftfly
-
----
-
-## 📫 Contato
-
-- 📧 Email: crisleyws@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/crisley-wolgien-simões
-- 🧑‍💻 GitHub: https://github.com/CrisleyWolgien
-
----
-
-⭐ Sempre aberto a aprender, evoluir e encarar novos desafios no backend.
+- [LinkedIn](https://www.linkedin.com/in/crisley-wolgien-sim%C3%B5es/)
+- [E-mail](mailto:crisleyws@gmail.com)
