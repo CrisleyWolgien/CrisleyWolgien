@@ -1,4 +1,4 @@
-# Olá, sou Crisley Wolgien Simões 👋
+# Olá, sou Crisley Wolgien Simões 
 
 Estudante de Engenharia de Software no Instituto Infnet, com foco em **desenvolvimento backend Python** e experiência profissional em suporte técnico e infraestrutura de TI.
 
